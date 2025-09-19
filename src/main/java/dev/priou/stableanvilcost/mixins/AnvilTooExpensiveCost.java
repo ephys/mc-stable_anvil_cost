@@ -10,8 +10,8 @@ import org.spongepowered.asm.mixin.injection.ModifyConstant;
 @OnlyIn(Dist.CLIENT)
 @Mixin(AnvilScreen.class)
 public class AnvilTooExpensiveCost {
-    @ModifyConstant(method = "renderLabels", constant = @Constant(intValue = 40, ordinal = 0))
-    public int maxCostAnvilCost(int base) {
-        return 256;
-    }
+  @ModifyConstant(method = "renderLabels", constant = @Constant(intValue = 40, ordinal = 0))
+  public int maxCostAnvilCost(int base) {
+    return 256;
+  }
 }
